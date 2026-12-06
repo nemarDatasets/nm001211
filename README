@@ -1,0 +1,43 @@
+# Distributional learning in adults and infants
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Distributional learning in adults and infants. This deposit contains 39 participant(s); 39 EEG recording(s); task(s): p300. Source record: https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5.
+1. The experiment The experiment is described in detail in the following publication: Wanrooij, Boersma & Van Zuijen (under review; details will follow soon). 2. The dataset This dataset consists of EEG-recordings (39 files in BDF-format) and a table (4 files = the same table in four formats: PDF, TXT, CSV and XLSX). 2.1. The EEG recordings The 39 files with EEG recordings are the files for the adults (= 1 file per participant). The files for the infants can be found here: http://dx.doi.org/10.6084/m9.figshare.1157812. Each of the 39 files is a recording of an adult participant’s EEG during a discrimination test after distributional vowel training. In the discrimination test, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi Active Two system (Biosemi Instrumentation BV, Amsterdam, The Netherlands), and downsampled from 8 kHz to 512 Hz (with Biosemi Decimator 86). 2.2. The table The table presents the following data per adult and infant participant: the identification number (ID), the age group (infant or adult), the experimental condition as specified by the Distribution Type (unimodal or bimodal) and the Standard Stimulus ([ε]
+
+This BIDS dataset contains 39 recordings (39 BDF) from 39 subject labels, 11.0 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Karin Wanrooij, Paul Boersma, Titia van Zuijen. "Distributional learning in adults and infants". https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Distributional learning in adults and infants, https://doi.org/10.6084/m9.figshare.1157804.v5 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1371/journal.pone.0109806
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 39 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in BDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+- The file names carry no task name; the task label `p300` was taken from the upstream record text (the upstream record description names the paradigm 'oddball' ("...t, the mismatch response (MMR) was measured in an oddball paradigm. The files were recorded with a Biosemi..."); no file or folder name carries a task name).
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 1 .csv file(s); 1 .pdf file(s); 1 .txt file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam approved the study protocol. Applied for approval with the Ethical Committee: KW.
+
+## At a glance
+
+- 39 participant(s); 39 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+
+## Licence basis
+
+The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.1157804.v5.

@@ -1,0 +1,32 @@
+{
+  "Name": "Distributional learning in adults and infants",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Karin Wanrooij",
+    "Paul Boersma",
+    "Titia van Zuijen"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.1157804.v5",
+      "URL": "https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0109806",
+    "https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5",
+    "https://doi.org/10.1016/s0010-0277(98)00075-4",
+    "https://doi.org/10.21437/interspeech.2019-1674",
+    "https://doi.org/10.31234/osf.io/6yhbe",
+    "https://doi.org/10.32657/10356/175760",
+    "https://doi.org/10.6084/m9.figshare.1157804",
+    "https://doi.org/10.7554/elife.28166.014"
+  ],
+  "EthicsApprovals": [
+    "The Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam approved the study protocol. Applied for approval with the Ethical Committee: KW."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
