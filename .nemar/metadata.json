@@ -1,0 +1,111 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Karin Wanrooij": {},
+    "Paul Boersma": {},
+    "Titia van Zuijen": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.1157804.v5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0109806",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/s0010-0277(98)00075-4",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.21437/interspeech.2019-1674",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.31234/osf.io/6yhbe",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.32657/10356/175760",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.1157804",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/elife.28166.014",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001211",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001211",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.1157812",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Distributional learning in adults and infants",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.55 GB (41 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 39 adult participants who completed a mismatch response (MMR) discrimination test in an oddball paradigm after distributional vowel training with unimodal or bimodal distributions. The dataset supports research on distributional learning of speech sounds and compares adult learning with that of infants. Recordings were made with a Biosemi Active Two system and downsampled to 512 Hz.",
+  "methods_description": "EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mismatch response"
+    },
+    {
+      "term": "distributional learning"
+    },
+    {
+      "term": "vowel perception"
+    },
+    {
+      "term": "oddball paradigm"
+    },
+    {
+      "term": "infants"
+    },
+    {
+      "term": "adults"
+    }
+  ],
+  "source_hash": "6b4a4599519da5cac4880926d2f22cb584565f0289c7c1db0bd4b3bfa066b916"
+}
