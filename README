@@ -1,4 +1,4 @@
-# Distributional learning in adults and infants
+# Distributional Learning in Adults and Infants (Adults EEG Subset)
 
 ## What this dataset is
 
@@ -10,10 +10,10 @@ This BIDS dataset contains 39 recordings (39 BDF) from 39 subject labels, 11.0 h
 
 ## Citation and contact
 
-Karin Wanrooij, Paul Boersma, Titia van Zuijen. "Distributional learning in adults and infants". https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5. This deposit is a signal-identical BIDS conversion of that release.
+Karin Wanrooij, Paul Boersma, Titia van Zuijen. "Distributional learning in adults and infants". https://figshare.com/articles/dataset/Distributional_learning_in_adults_and_infants/1157804/5. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: Distributional learning in adults and infants, https://doi.org/10.6084/m9.figshare.1157804.v5 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: Distributional learning in adults and infants, https://doi.org/10.6084/m9.figshare.1157804.v5 (version 5, CC-BY-4.0), retrieved 2026-12-06.
 Associated publication: https://doi.org/10.1371/journal.pone.0109806
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 39 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
@@ -36,7 +36,7 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 39 participant(s); 39 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+- 39 participant(s); 39 EEG recording(s); task(s): p300; device (sidecar): Biosemi; sampling 512.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 

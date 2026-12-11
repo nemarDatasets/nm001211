@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T03:20:33+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Distributional learning in adults and infants",
+  "dataset_title": "Distributional Learning in Adults and Infants (Adults EEG Subset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

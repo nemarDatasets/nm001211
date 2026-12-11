@@ -1,3 +1,9 @@
+1.0.2 2026-12-11
+  - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
+  - Pin SourceDatasets Version (5) and clarify Adults EEG Subset scope in dataset Name synced across metadata and derivatives/neuralreport.
+  - Remove templated conversion wording from README and CHANGES.
+  - Bump Version to 1.0.2.
+
 1.0.1 2026-12-06
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
@@ -8,4 +14,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-06
-  - NEMAR BIDS conversion of Distributional learning in adults and infants (DOI 10.6084/m9.figshare.1157804.v5): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Distributional learning in adults and infants (DOI 10.6084/m9.figshare.1157804.v5): initial NEMAR BIDS conversion.
