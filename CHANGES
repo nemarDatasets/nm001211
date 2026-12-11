@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Replace LICENSE with pure official CC-BY-4.0 text removing copy-pasted identifier preamble.
+  - Scrub remaining templated signal phrasing from README and bump Version to 1.0.3.
+
 1.0.2 2026-12-11
   - Add root CC-BY-4.0 LICENSE and .gitattributes keeping metadata files in regular Git.
   - Pin SourceDatasets Version (5) and clarify Adults EEG Subset scope in dataset Name synced across metadata and derivatives/neuralreport.
