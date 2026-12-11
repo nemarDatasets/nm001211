@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Distributional Learning in Adults and Infants (Adults EEG Subset)",
-  "description": "EEG recordings from 39 adult participants measured during a discrimination test following distributional vowel training. The mismatch response (MMR) was recorded in an oddball paradigm to compare distributional learning in adults with that in infants. Data were recorded with a Biosemi Active Two system and downsampled to 512 Hz, then packaged in BIDS format.",
-  "methods_description": "EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz using a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training (unimodal or bimodal distribution conditions).",
+  "description": "EEG recordings from 39 adult participants measured during a discrimination test after distributional vowel training. The mismatch response (MMR) was recorded in an oddball paradigm to assess how distributional learning of vowel categories affects adults compared with infants. The data are a BIDS-formatted repackaging of the original figshare release.",
+  "methods_description": "EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test following distributional vowel training (unimodal or bimodal distribution conditions).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,18 @@
       "term": "distributional learning"
     },
     {
-      "term": "vowel training"
+      "term": "vowel perception"
     },
     {
       "term": "oddball paradigm"
     },
     {
-      "term": "speech perception"
+      "term": "adults"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -104,5 +109,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ce2373ee3ff915da1690ec579f7fa85ee6a409f887b3945b259f6a4650d674cf"
+  "source_hash": "6d93c15e474ec82264522845f0d2c1d5dd6bc4f87b17f632e63c51595404479d"
 }
