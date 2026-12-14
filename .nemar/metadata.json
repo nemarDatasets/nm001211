@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Distributional Learning in Adults and Infants (Adults EEG Subset)",
-  "description": "EEG recordings from 39 adult participants measured during a discrimination test after distributional vowel training. The mismatch response (MMR) was recorded in an oddball paradigm to assess how distributional learning of vowel categories affects adults compared with infants. The data are a BIDS-formatted repackaging of the original figshare release.",
+  "title": "Distributional learning in adults and infants",
+  "description": "Adult EEG subset only; no infant recordings. Upstream-downsampled (8 kHz to 512 Hz) derivative EEG from a vowel-discrimination oddball task after distributional training, comprising 39 adult recordings.",
   "methods_description": "EEG was recorded with a Biosemi Active Two system and downsampled from 8 kHz to 512 Hz with a Biosemi Decimator. The mismatch response was measured in an oddball paradigm during a discrimination test following distributional vowel training (unimodal or bimodal distribution conditions).",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Karin Wanrooij": {},
     "Paul Boersma": {},

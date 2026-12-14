@@ -1,3 +1,7 @@
+1.0.4 2026-12-14
+  - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+  - Correct derivative classification for source downsampling and replace the unsupported P300 task label with source-grounded vowel discrimination; clarify source participant count.
+
 1.0.3 2026-12-11
   - Replace LICENSE with pure official CC-BY-4.0 text removing copy-pasted identifier preamble.
   - Scrub remaining templated signal phrasing from README and bump Version to 1.0.3.
