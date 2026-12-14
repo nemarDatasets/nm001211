@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Distributional Learning in Adults and Infants (Adults EEG Subset)`.
+Automated signal quality and feasibility summary for `Distributional learning in adults and infants`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -1,4 +1,5 @@
 1.0.4 2026-12-14
+  - Store the QC HTML report in regular Git; synchronize report title and recording paths without rerunning or changing QC values.
   - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
   - Correct derivative classification for source downsampling and replace the unsupported P300 task label with source-grounded vowel discrimination; clarify source participant count.
 
