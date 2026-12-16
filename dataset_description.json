@@ -28,7 +28,7 @@
   "EthicsApprovals": [
     "The Ethical Committee of the Faculty of Social and Behavioral Sciences at the University of Amsterdam approved the study protocol."
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "GeneratedBy": [
     {

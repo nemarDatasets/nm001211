@@ -1,3 +1,6 @@
+1.0.5 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.4 2026-12-14
   - Store the QC HTML report in regular Git; synchronize report title and recording paths without rerunning or changing QC values.
   - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
