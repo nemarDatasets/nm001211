@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Distributional learning in adults and infants",
-  "description": "EEG recordings from 39 adult participants collected during a discrimination test after distributional vowel training. The mismatch response (MMR) was measured with an oddball paradigm to assess distributional learning. This BIDS derivative contains the adult subset only, with Biosemi ActiveTwo recordings downsampled from 8 kHz to 512 Hz before deposit.",
-  "methods_description": "Adult participants received distributional vowel training and then completed a discrimination test. The mismatch response was recorded with a Biosemi ActiveTwo EEG system in an oddball paradigm. Recordings were downsampled from 8 kHz to 512 Hz with Biosemi Decimator 86 before deposit.",
+  "description": "Adult EEG recordings from a discrimination test following distributional vowel training, with the mismatch response (MMR) measured in an oddball paradigm. The BIDS derivative covers 39 adult participants, with Biosemi ActiveTwo data downsampled from 8 kHz to 512 Hz before deposit. Infant recordings belong to a separate source deposit and are not included.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system during a vowel discrimination test after distributional training, using an oddball paradigm to elicit the mismatch response. Recordings were downsampled from 8 kHz to 512 Hz with Biosemi Decimator 86 before deposit and packaged in BDF format into BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,19 +16,19 @@
       "term": "EEG"
     },
     {
-      "term": "distributional learning"
+      "term": "mismatch response"
     },
     {
-      "term": "mismatch response"
+      "term": "distributional learning"
     },
     {
       "term": "vowel discrimination"
     },
     {
-      "term": "speech perception"
+      "term": "oddball paradigm"
     },
     {
-      "term": "oddball paradigm"
+      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -99,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "46f0f19e5e72ead477b7752f7f2791b1a663c61bac477cf8a29856003bacb26b"
+  "source_hash": "cfaed73c3245334cf3d88c77119e3ad6121984820f23aee965ffeda16d921d05"
 }
