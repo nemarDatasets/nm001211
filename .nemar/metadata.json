@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Distributional learning in adults and infants",
-  "description": "Adult EEG recordings from a discrimination test following distributional vowel training, with the mismatch response (MMR) measured in an oddball paradigm. The BIDS derivative covers 39 adult participants, with Biosemi ActiveTwo data downsampled from 8 kHz to 512 Hz before deposit. Infant recordings belong to a separate source deposit and are not included.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system during a vowel discrimination test after distributional training, using an oddball paradigm to elicit the mismatch response. Recordings were downsampled from 8 kHz to 512 Hz with Biosemi Decimator 86 before deposit and packaged in BDF format into BIDS.",
+  "description": "This dataset contains adult EEG recordings from 39 participants collected during a discrimination test following distributional vowel training. The mismatch response (MMR) was measured in an oddball paradigm to assess distributional learning. It is a BIDS derivative of a Figshare deposit, with the Biosemi recordings downsampled to 512 Hz, and it includes adult data only, with no infant recordings.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system at 8 kHz and downsampled to 512 Hz with the Biosemi Decimator 86 before deposit. The mismatch response was measured in an oddball paradigm during a discrimination test after distributional vowel training. The recordings are stored in BDF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,10 +16,10 @@
       "term": "EEG"
     },
     {
-      "term": "mismatch response"
+      "term": "distributional learning"
     },
     {
-      "term": "distributional learning"
+      "term": "mismatch response"
     },
     {
       "term": "vowel discrimination"
@@ -28,7 +28,9 @@
       "term": "oddball paradigm"
     },
     {
-      "term": "speech perception"
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
     }
   ],
   "related_identifiers": [
@@ -99,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cfaed73c3245334cf3d88c77119e3ad6121984820f23aee965ffeda16d921d05"
+  "source_hash": "ed726f18356d3f5e8c12927de37d0e3e199d3f60731e8816efe53bfdd4795593"
 }
