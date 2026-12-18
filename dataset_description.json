@@ -36,5 +36,6 @@
       "Version": "86",
       "Description": "The pinned Figshare v5 source states that acquired 8 kHz recordings were downsampled to 512 Hz before deposit."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001211"
 }
